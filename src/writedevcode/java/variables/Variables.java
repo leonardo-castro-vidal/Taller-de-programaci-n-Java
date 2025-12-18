@@ -12,7 +12,7 @@ package writedevcode.java.variables;
 public class Variables {
 
 	public static void main(String[] args) {
-		System.out.println("Bienvenidos al taller de programacion en Java.");
+		
 	}
 
 }
