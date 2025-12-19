@@ -9,10 +9,16 @@
 */
 package writedevcode.java.variables;
 
-public class Variables {
+public class Variable {
 
 	public static void main(String[] args) {
-		
+		/*
+		boolean x = true,y = true;
+		System.out.println("x : "+(!x));
+		System.out.println("y : "+(!y));
+		System.out.println("x != y : "+(x != y));
+		System.out.println("x == y : "+(x == y));
+		*/
 	}
 
 }
